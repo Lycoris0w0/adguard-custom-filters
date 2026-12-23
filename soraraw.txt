@@ -1,0 +1,13 @@
+! Title: Soraraw Safari
+! Version: 1.0.0
+! Description: Site-specific Safari content blocking for soraraw.com
+@@||soraraw.com^$generichide
+||www.gstatic.com/generate_204$domain=soraraw.com
+||pagead2.googlesyndication.com^$domain=soraraw.com
+||www.googletagservices.com^$domain=soraraw.com
+||static.ads-twitter.com^$domain=soraraw.com
+||tpc.googlesyndication.com^$domain=soraraw.com
+||www.googleadservices.com^$domain=soraraw.com
+||securepubads.g.doubleclick.net^$domain=soraraw.com
+soraraw.com##section[class^="home-v2_adsSection"]
+soraraw.com##div[class^="ReactionPanel_chapterEndAd"]
